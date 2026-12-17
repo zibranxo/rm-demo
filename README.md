@@ -5,16 +5,16 @@
 ![Pandas](https://img.shields.io/badge/Pandas-2.0%2B-green)
 ![License](https://img.shields.io/badge/License-MIT-lightgrey)
 
-A robust, interactive web application built with Streamlit and Pandas designed to streamline the student shortlisting process. It allows users to upload raw student datasets, automatically clean and validate them in real-time, dynamically filter candidates based on a minimum total score requirement, and manage candidate statuses interactively.
+A Streamlit app for reviewing student CSV submissions. It applies the cleaning steps in `data_cleaning.py`, filters by a minimum score, lets a reviewer mark records as debarred, and exports the resulting list. The repository includes a synthetic sample CSV.
 
 ---
 
 ## Live Demo & Presentation
 
-* **Live Application:** [Link to Live Application](https://rm-demo.streamlit.app/)
-* **Video Demonstration:** [Link to 90-second Demo Video](https://drive.google.com/drive/u/2/folders/1dYoZdqdSKDFkWTc5uRyR_lG69OtDwKuZ)
+* **Live Application:** [Open the live Streamlit app](https://rm-demo.streamlit.app/)
+* **Video Demonstration:** [Open the demo video folder](https://drive.google.com/drive/u/2/folders/1dYoZdqdSKDFkWTc5uRyR_lG69OtDwKuZ)
 
-> **Note for Reviewers:** The video demonstration highlights the Upload process, the auto-cleaning functionality, the interactive Debar toggle filtering, and the CSV export capabilities.
+> The hosted app may need to wake after inactivity. The video link opens a Drive folder rather than a single video file.
 
 ---
 
